@@ -2,6 +2,13 @@
 
 Licensing and citation details for the images in this folder: Earth and Moon (NASA), Jupiter (NASA), Saturn and Neptune (third-party maps), a Uranus placeholder, then the 17 USGS products.
 
+The app shows the same information: each `/<body>/` and `/<body>/trajectory/` page
+has a **Credits** link at the bottom-left of the sidebar that opens a popup with the
+sources and credits for the images drawn on that page. That popup is generated from
+`examples/shared/textureCredits.js`; if you add or change a texture, update that file
+and this one together. Open questions are tracked in issue #13 and summarized in
+"Still open" at the end of this file.
+
 ## What the USGS Astropedia pages and API provide
 
 Astropedia has no machine-readable license field (no SPDX identifier or license
@@ -12,24 +19,73 @@ URL). Each product page does carry a few free-text fields, copied below:
 - Authors, originators and publisher, the source data archive, and a list of
   references written into the abstract/process description.
 
-"Public domain" is stated explicitly on the products marked so. For the rest,
-"None" means the page states no restriction, and "Please cite authors" asks for
-attribution. Nothing on these pages adds restrictions beyond that. The USGS
-STAC API (`stac.astrogeology.usgs.gov`) has no collection covering these
-global maps, so it offers nothing further. These are the pages' own words, not
-legal advice; check a product page before redistributing anything.
+"Public domain" is stated explicitly on the products marked so, and "Please cite
+authors" asks for attribution. Astropedia does not define "None" in these fields
+(its "About" page, https://astrogeology.usgs.gov/search/about, says nothing about
+constraints), so we read "None" as "no restriction stated", not as a license grant.
+Nothing on these pages adds restrictions beyond what is quoted. The USGS STAC API
+(`stac.astrogeology.usgs.gov`) has no collection covering these global maps, so it
+offers nothing further. These are the pages' own words, not legal advice; check a
+product page before redistributing anything.
+
+## General reuse terms
+
+Checked on 2026-12-12.
+
+- **NASA.** NASA's Images and Media Usage Guidelines
+  (https://www.nasa.gov/nasa-brand-center/images-and-media/) say: "NASA content -
+  images, audio, video, and media files used in the rendition of 3-dimensional
+  models, such as texture maps and polygon data in any format - generally are not
+  subject to copyright in the United States. You may use this material for
+  educational or informational purposes, including photo collections, textbooks,
+  public exhibits, computer graphical simulations and Internet Web pages. ...
+  NASA content used in a factual manner that does not imply endorsement may be
+  used without needing explicit permission. NASA should be acknowledged as the
+  source of the material. NASA occasionally uses copyright-protected material of
+  third parties with permission on its website. Those images will be marked
+  identified as copyright protected with the name of the copyright holder." The
+  page also says that for commercial use the material "must not explicitly or
+  implicitly convey NASA's endorsement of commercial goods or services".
+- **USGS.** We could not read USGS's policy page directly (the site returned HTTP
+  403 to an automated fetch): https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+  and https://www.usgs.gov/information-policies-and-instructions/acknowledging-or-crediting-usgs.
+  Search-result summaries of those pages say that USGS-authored or produced data
+  and information are in the U.S. public domain, that USGS asks for credit (the
+  suggested pattern is "(product or data name) courtesy of the U.S. Geological
+  Survey"), and that non-USGS material used with permission on USGS sites must be
+  cleared with its rights holder. Treat this paragraph as unverified until the
+  policy page itself has been read.
+- **Third-party maps** (Saturn, Neptune): see the author's own terms below.
+- **No NASA or USGS page we read marks its image as copyright-protected by a third
+  party.** Where those sources name other authors (for example Mercury, Ceres,
+  Europa, Tethys, Rhea, Pluto and Charon), the credits are given in each entry and in
+  the in-app popup. Björn Jónsson's maps are his own work, not NASA/USGS content; his
+  terms are quoted in their entries.
 
 ## Earth and Moon (NASA)
 
-- `earth.jpg`: NASA Earth Observatory, *Blue Marble Next Generation*, September
-  2004 (5400x2700), downloaded from the NASA asset URL in `README.md`. I did not
-  re-check the credit line or usage terms for this image from NASA's own page;
-  see the Blue Marble collection (https://visibleearth.nasa.gov/collection/1484/blue-marble)
-  for those.
+- `earth.jpg`: NASA Earth Observatory, **Blue Marble: Next Generation**, September
+  2004 (5400x2700).
+  - Page: https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/
+    (the Visible Earth collection page, https://visibleearth.nasa.gov/collection/1484/blue-marble,
+    redirects to the same site).
+  - File: https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/september/world.200409.3x5400x2700.jpg
+  - From the page: "Blue Marble: Next Generation was produced by Reto Stöckli, NASA
+    Earth Observatory (NASA Goddard Space Flight Center)"; the September 2004
+    image is captioned "NASA image courtesy Reto Stöckli and Robert Simmon". It also
+    says: "Anyone using or republishing Blue Marble: Next Generation please credit
+    'NASA Earth Observatory.'" Acknowledgments are in the paper it links, *The Blue
+    Marble Next Generation - A true color Earth dataset including seasonal dynamics
+    from MODIS* (PDF).
+  - Used at its downloaded size.
 - `moon.jpg`: NASA SVS 4720, *CGI Moon Kit*, LROC WAC color mosaic (2048x1024).
   The SVS page asks: "Please give credit for this item to: NASA's Scientific
   Visualization Studio", with visualizer Ernie Wright (STC) and scientist Noah
-  Petro (NASA/GSFC). https://svs.gsfc.nasa.gov/4720/
+  Petro (NASA/GSFC). Data set: LROC WAC Color Mosaic (Natural Color Hapke
+  Normalized WAC Mosaic), Lunar Reconnaissance Orbiter Camera.
+  - Page: https://svs.gsfc.nasa.gov/4720/
+  - File: https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_2k.jpg
+  - Used at its downloaded size.
 
 ## Jupiter (NASA)
 
@@ -112,6 +168,7 @@ legal advice; check a product page before redistributing anything.
 ### Mercury (`mercury.jpg`)
 
 - Product: [Mercury MESSENGER MDIS Basemap MD3 Color Global Mosaic 665m](https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_basemap_md3_color_global_mosaic_665m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Mercury_MESSENGER_MDIS_Basemap_MD3Color_Mosaic_Global_665m.tif
 - Access constraints: None; use constraints: Please cite authors
 - Authors: Applied Coherent Technology Corporation
 - Originators: NASA, Johns Hopkins Applied Physics Laboratory, Arizona State University, Carnegie Science
@@ -127,6 +184,7 @@ Suggested references (as listed on the product page):
 ### Venus (`venus.jpg`)
 
 - Product: [Venus Magellan Global C3-MDIR Synthetic Color Mosaic 4641m](https://astrogeology.usgs.gov/search/map/venus_magellan_global_c3_mdir_synthetic_color_mosaic_4641m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Venus_Magellan_C3-MDIR_Colorized_Global_Mosaic_4641m.tif
 - Access constraints: public domain; use constraints: None
 - Authors: USGS Astrogeology Science Center
 - Originators: PDS Geosciences Node
@@ -145,6 +203,7 @@ Suggested references (as listed on the product page):
 ### Mars (`mars.jpg`)
 
 - Product: [Mars Viking Global Color Mosaic 925m](https://astrogeology.usgs.gov/search/map/mars_viking_global_color_mosaic_925m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Mars_Viking_ClrMosaic_global_925m.tif
 - Access constraints: public domain; use constraints: None
 - Authors: USGS Astrogeology Science Center
 - Originators: Planetary Data System
@@ -162,6 +221,7 @@ Suggested references (as listed on the product page):
 ### Ceres (`ceres.jpg`)
 
 - Product: [Ceres Dawn FC Global Mosaic 400m](https://astrogeology.usgs.gov/search/map/ceres_dawn_fc_global_mosaic_400m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Ceres_Dawn_FC_DLR_global_20ppd_Oct2015.tif
 - Access constraints: None; use constraints: Please cite authors
 - Authors: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
 - Originators: USGS Astrogeology Science Center
@@ -186,6 +246,7 @@ Suggested references (as listed on the product page):
 ### Io (`io.jpg`)
 
 - Product: [Io Galileo SSI / Voyager Color Merged Global Mosaic 1km](https://astrogeology.usgs.gov/search/map/io_galileo_ssi_voyager_color_merged_global_mosaic_1km)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif
 - Access constraints: public domain; use constraints: None
 - Authors: USGS Astrogeology Science Center
 - Originators: Planetary Data System
@@ -205,6 +266,7 @@ Suggested references (as listed on the product page):
 ### Europa (`europa.jpg`)
 
 - Product: [Europa Voyager - Galileo SSI Global Mosaic 500m](https://astrogeology.usgs.gov/search/map/europa_voyager_galileo_ssi_global_mosaic_500m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Europa_Voyager_GalileoSSI_global_mosaic_500m.tif
 - Access constraints: None; use constraints: None
 - Authors: Tammy Becker
 - Originators: Archinal, B., Colvin, T, Davies, M, Gitlin, A., Kirk, R., Weller, L.
@@ -225,6 +287,7 @@ Suggested references (as listed on the product page):
 ### Ganymede (`ganymede.jpg`)
 
 - Product: [Ganymede Voyager - Galileo SSI Color Global Mosaic 1.4km](https://astrogeology.usgs.gov/search/map/ganymede_voyager_galileo_ssi_color_global_mosaic_1_4km)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Ganymede_Voyager_GalileoSSI_Global_ClrMosaic_1435m.tif
 - Access constraints: Public domain; use constraints: None
 - Authors: USGS Astrogeology Science Center
 - Publisher: USGS Astrogeology Science Center
@@ -249,6 +312,7 @@ Suggested references (as listed on the product page):
 ### Callisto (`callisto.jpg`)
 
 - Product: [Callisto Galileo/Voyager Global Mosaic 1km](https://astrogeology.usgs.gov/search/map/callisto_galileo_voyager_global_mosaic_1km)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif
 - Access constraints: public domain; use constraints: None
 - Originators: USGS Astrogeology Science Center
 - Publisher: USGS Astrogeology Science Center
@@ -260,6 +324,7 @@ Suggested references (as listed on the product page):
 ### Enceladus (`enceladus.jpg`)
 
 - Product: [Enceladus Cassini Global Mosaic 110m](https://astrogeology.usgs.gov/search/map/enceladus_cassini_global_mosaic_110m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Enceladus_Cassini_mosaic_global_110m.tif
 - Access constraints: Public domain; use constraints: Please cite authors
 - Originators: Cassini Team, Jet Propulsion Laboratory, Space Science Institute
 - Publisher: USGS Astrogeology Science Center
@@ -281,6 +346,7 @@ Suggested references (as listed on the product page):
 ### Tethys (`tethys.jpg`)
 
 - Product: [Tethys Cassini Global Mosaic 293m](https://astrogeology.usgs.gov/search/map/tethys_cassini_global_mosaic_293m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Tethys_Cassini_mosaic_global_293m.tif
 - Access constraints: Public domain; use constraints: Please cite authors
 - Authors: Roatsch, T., Kersten, E., Hoffmeister, A., Wahlisch, M.
 - Originators: NASA, JPL, Space Science Institute
@@ -296,6 +362,7 @@ Suggested references (as listed on the product page):
 ### Dione (`dione.jpg`)
 
 - Product: [Dione Cassini - Voyager Global Mosaic 154m](https://astrogeology.usgs.gov/search/map/dione_cassini_voyager_global_mosaic_154m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Dione_Cassini_Voyager_mosaic_global_154m.tif
 - Access constraints: Public domain; use constraints: Please cite authors
 - Originators: NASA, JPL, Space Science Institute
 - Publisher: USGS Astrogeology Science Center
@@ -314,6 +381,7 @@ Suggested references (as listed on the product page):
 ### Rhea (`rhea.jpg`)
 
 - Product: [Rhea Cassini - Voyager Global Mosaic 417m](https://astrogeology.usgs.gov/search/map/rhea_cassini_voyager_global_mosaic_417m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Rhea_Cassini_Voyager_mosaic_global_417m.tif
 - Access constraints: Public domain; use constraints: Please cite authors
 - Authors: T. Roatsch, E. Kersten, A. Hoffmeister, M. Wahlisch
 - Originators: NASA, JPL, Space Science Institute
@@ -333,6 +401,7 @@ Suggested references (as listed on the product page):
 ### Titan (`titan.jpg`)
 
 - Product: [Titan Cassini ISS Global Mosaic 4005m](https://astrogeology.usgs.gov/search/map/titan_cassini_iss_global_mosaic_4005m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Titan_ISS_P19658_Mosaic_Global_4km.tif
 - Access constraints: None; use constraints: Please cite authors
 - Authors: Cassini ISS Team
 - Originators: NASA/JPL-Caltech/SSI
@@ -356,6 +425,7 @@ Suggested references (as listed on the product page):
 ### Iapetus (`iapetus.jpg`)
 
 - Product: [Iapetus Cassini - Voyager Global Mosaic 803m](https://astrogeology.usgs.gov/search/map/iapetus_cassini_voyager_global_mosaic_803m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Iapetus_Cassini_Voyager_mosaic_global_783m.tif
 - Access constraints: Public domain; use constraints: Please cite authors
 - Originators: Space Science Institute, Cassini Team, Jet Propulsion Laboratory
 - Publisher: USGS Astrogeology Science Center
@@ -375,6 +445,7 @@ Suggested references (as listed on the product page):
 ### Triton (`triton.jpg`)
 
 - Product: [Triton Voyager 2 Global Color Mosaic 600m](https://astrogeology.usgs.gov/search/map/triton_voyager_2_global_color_mosaic_600m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif
 - Access constraints: public domain; use constraints: Please cite authors
 - Authors: Lunar and Planetary Institute
 - Originators: NASA, Jet Propulsion Laboratory, Dr. Paul Schenk
@@ -397,6 +468,7 @@ Suggested references (as listed on the product page):
 ### Pluto (`pluto.jpg`)
 
 - Product: [Pluto New Horizons LORRI - MVIC Global Mosaic 300m](https://astrogeology.usgs.gov/search/map/pluto_new_horizons_lorri_mvic_global_mosaic_300m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif
 - Access constraints: None; use constraints: Please cite authors
 - Authors: New Horizons Team
 - Originators: NASA, Johns Hopkins University Applied Physics Laboratory, Southwest Research Institute, Lunar and Planetary Institute
@@ -414,6 +486,7 @@ Suggested references (as listed on the product page):
 ### Charon (`charon.jpg`)
 
 - Product: [Charon New Horizons LORRI MVIC Global Mosaic 300m](https://astrogeology.usgs.gov/search/map/charon_new_horizons_lorri_mvic_global_mosaic_300m)
+- File downloaded: https://planetarymaps.usgs.gov/mosaic/Charon_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif
 - Access constraints: None; use constraints: Please cite authors
 - Authors: New Horizons Team
 - Originators: NASA, Johns Hopkins University Applied Physics Laboratory, Southwest Research Institute, Lunar and Planetary Institute
@@ -427,3 +500,24 @@ Suggested references (as listed on the product page):
 - Moore, J. M., McKinnon, W. B., Spencer, J. R., Howard, A. D., Schenk, P. M., Beyer, R. A., Nimmo, F., et al. (2016). The Geology of Pluto and Charon Through the Eyes of New Horizons.
 - Science, 351 (6279), 1284-1293. https://10.1126/science.aad7055
 - Schenk, P., Beyer, R. A., McKinnon, W. B., Moore, J. M., Spencer, J. R., White, O. L., New Horizons Geology and Geophysics Investigation Team, et al. (2018). Breaking Up is Hard to Do: Global Cartography and Topography of Charon from New Horizons. Icarus, 315, 124-145. https://doi.org/10.1016/j.icarus.2018.06.010
+
+## Still open
+
+Tracked in issue #13; none of these block using the images, but they are not
+settled:
+
+- Whether "None" in an Astropedia constraint field means "no restriction" or "not
+  filled in" (Mercury, Ceres, Europa, Titan, Pluto, Charon, and the use constraint of
+  the others marked "None"). The Astropedia "About" page does not define it.
+- The USGS policy page itself has not been read (see "General reuse terms").
+- Jupiter's PIA02864 page gives only a credit line; NASA's general media guidelines
+  above are what we rely on for terms.
+- Björn Jónsson's terms (Saturn, Neptune) are informal text on a personal site
+  ("publicly available ... please mention their origin"), not a license. He also asks to
+  see uses of his maps.
+- Jupiter's longitude system is not stated by its source and its polar caps are
+  synthesized; Neptune's north (above ~50N) is fictional; Uranus is a placeholder.
+- Callisto's Astropedia page lists no references.
+- Some reference lists above are copied verbatim from the pages and a few citations
+  may be split where the source text wrapped.
+

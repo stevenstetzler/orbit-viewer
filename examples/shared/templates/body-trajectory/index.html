@@ -137,6 +137,7 @@ import { mountEpochControls } from '../../examples/shared/epochInput.js';
 import { mountTimeWindowControls } from '../../examples/shared/timeWindow.js';
 import { mountTrajectoryLines } from '../../examples/shared/trajectoryLines.js';
 import { hasSurfaceTexture, makeMarkerMesh, orientMarker, setMarkerDotColor, updateMarkerDots } from '../../examples/shared/surfaceTextures.js';
+import { mountCreditsLink } from '../../examples/shared/creditsPopup.js';
 
 const { load, str2et, et2utcCalendar, openRemoteSpk, openRemoteFile, spkez, bodyName } = window.spicejs;
 
@@ -223,6 +224,7 @@ window.addEventListener('resize', () => {
   trajectoryLines.setResolution(viewport.clientWidth, viewport.clientHeight);
 });
 let demo = null; // the loaded session; set once kernels are open (animate() below reads it from its first frame)
+mountCreditsLink(document.getElementById('sidebar'), () => demo?.bodies ?? []);
 function animate() {
   requestAnimationFrame(animate);
   controls.update();

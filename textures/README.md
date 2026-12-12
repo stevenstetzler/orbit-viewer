@@ -27,7 +27,9 @@ Each map was a full-resolution GeoTIFF (up to ~800 MB), downsampled to at most
 so a body's page stays a few MB. Where a source file's central meridian was
 not 0 (or its extent did not start at -180), the image was rolled so east
 longitude 0 is the centre column. License and citation details for every image are in
-[CREDITS.md](CREDITS.md).
+[CREDITS.md](CREDITS.md), and each `/<body>/` page has a **Credits** link (bottom-left of
+the sidebar) that opens the credits for the images drawn on that page; that popup reads
+`examples/shared/textureCredits.js`, which must be kept in step with `CREDITS.md`.
 
 | File | Source product | Source resolution | Credit |
 | --- | --- | --- | --- |

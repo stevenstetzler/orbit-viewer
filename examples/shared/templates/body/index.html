@@ -90,6 +90,7 @@ import {
 } from '../examples/shared/kernelSession.js';
 import { mountEpochControls } from '../examples/shared/epochInput.js';
 import { makeMarkerMesh, orientMarker, updateMarkerDots } from '../examples/shared/surfaceTextures.js';
+import { mountCreditsLink } from '../examples/shared/creditsPopup.js';
 
 const { load, str2et, et2utcCalendar, openRemoteSpk, openRemoteFile, spkez } = window.spicejs;
 
@@ -173,6 +174,7 @@ window.addEventListener('resize', () => {
   renderer.setSize(viewport.clientWidth, viewport.clientHeight);
 });
 let demo = null; // the loaded session; set once kernels are open (animate() below reads it from its first frame)
+mountCreditsLink(document.getElementById('sidebar'), () => demo?.bodies ?? []);
 function animate() {
   requestAnimationFrame(animate);
   controls.update();
