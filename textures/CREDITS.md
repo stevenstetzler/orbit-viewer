@@ -1,6 +1,6 @@
 # Credits and license information
 
-Licensing and citation details for the images in this folder.
+Licensing and citation details for the images in this folder: Earth and Moon (NASA), Jupiter (NASA), Saturn (a third-party map), then the 17 USGS products.
 
 ## What the USGS Astropedia pages and API provide
 
@@ -30,6 +30,48 @@ legal advice; check a product page before redistributing anything.
   The SVS page asks: "Please give credit for this item to: NASA's Scientific
   Visualization Studio", with visualizer Ernie Wright (STC) and scientist Noah
   Petro (NASA/GSFC). https://svs.gsfc.nasa.gov/4720/
+
+## Jupiter (NASA)
+
+- `jupiter.jpg`: NASA/JPL/University of Arizona, **PIA02864, "Still from
+  Planetwide Movie"** (NASA Photojournal, image added 12/27/2000; Cassini
+  Orbiter, Imaging Science Subsystem).
+  - Page: https://photojournal.jpl.nasa.gov/catalog/PIA02864 (redirects to
+    https://science.nasa.gov/photojournal/still-from-planetwide-movie/)
+  - File: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02864/PIA02864.tif
+  - Credit line on the page: "NASA/JPL/University of Arizona".
+  - Per the page: a color cylindrical projection of the complete circumference of
+    Jupiter, from 60 degrees south to 60 degrees north, produced from six images
+    taken by Cassini's narrow-angle camera on Oct. 31, 2000 in red, green and blue
+    filters; the smallest visible features at the equator are about 600 km across.
+  - The page has no license text beyond the credit line. See #13 for the open
+    question of NASA's media usage terms.
+  - Changes made here: the polar caps were synthesized (edge rows faded to a flat
+    color), and the image was saved as a JPEG.
+
+## Saturn (Björn Jónsson)
+
+- `saturn.jpg`: **Björn Jónsson, "A map of Saturn"**.
+  - Page: https://bjj.mmedia.is/data/saturn/
+  - File: https://bjj.mmedia.is/data/saturn/saturn.jpg (2880x1440; the author made
+    the map at 9000x4500).
+  - Source data, per the author: 56 Cassini images of Saturn's southern
+    hemisphere from September 2004, and for the northern hemisphere the northern
+    half of a 2002 map he made from 31 Voyager 2 images; synthetic green channel,
+    color adjusted. Data came from NASA's Planetary Data System (IMG and RMS nodes).
+  - Map details, per the author: simple cylindrical, latitudes -90 (bottom) to 90
+    (top), planetographic, longitude 0 at the left edge; meant to be rendered on an
+    ellipsoid of 60268 km equatorial and 54364 km polar radius.
+  - Usage terms, quoted from https://bjj.mmedia.is/acknow.html: "The planetary
+    maps on these pages are publicly available. You do not need a special
+    permission to use them but if you do then please mention their origin in
+    your work, e.g. 'created by Björn Jónsson' or something equivalent. Also I
+    would like to see renderings/animations created using them if possible, I'm
+    interested in space art."
+  - Changes made here: longitude 0 rolled to the image centre, rows resampled
+    from planetographic to planetocentric latitude, saved as a JPEG.
+  - The author describes the map as a work in progress ("an improved version of
+    the map will hopefully show up in the future"), with some faint seams.
 
 ## USGS Astropedia products
 

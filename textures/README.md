@@ -10,13 +10,15 @@ IAU pole/prime-meridian constants in `kernels/pck00011.tpc`
 | --- | --- |
 | `earth.jpg` | NASA Earth Observatory, Blue Marble Next Generation, September 2004 (5400x2700): https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/september/world.200409.3x5400x2700.jpg |
 | `moon.jpg` | NASA Scientific Visualization Studio #4720, LROC color mosaic (2048x1024): https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_2k.jpg |
+| `jupiter.jpg` | NASA/JPL/University of Arizona, [PIA02864 "Still from Planetwide Movie"](https://photojournal.jpl.nasa.gov/catalog/PIA02864), Cassini color cylindrical map (1799x600): https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02864/PIA02864.tif |
+| `saturn.jpg` | Björn Jónsson, [A map of Saturn](https://bjj.mmedia.is/data/saturn/) (Cassini south, Voyager 2 north; 2880x1440): https://bjj.mmedia.is/data/saturn/saturn.jpg |
 
 NASA imagery is generally not copyrighted; see
 https://www.nasa.gov/nasa-brand-center/images-and-media/ for usage guidelines.
 
 ## USGS Astropedia global maps
 
-Everything except `earth.jpg` and `moon.jpg` comes from the USGS Astrogeology
+Everything except `earth.jpg`, `moon.jpg`, `jupiter.jpg` and `saturn.jpg` comes from the USGS Astrogeology
 Science Center's Astropedia catalog (https://astrogeology.usgs.gov/search).
 Each map was a full-resolution GeoTIFF (up to ~800 MB), downsampled to at most
 4096x2048 and re-encoded as a progressive JPEG (quality 82-86, none over 2.5 MB)
@@ -57,3 +59,19 @@ features; they rely on their GeoTIFF georeferencing, as do the rest.
 Not included: Vesta (the Dawn map uses the post-2012 prime meridian, which does
 not match `pck00011.tpc`'s older IAU Vesta orientation), and Mimas, Eros,
 Bennu and Ryugu (no suitable georeferenced global map in Astropedia).
+
+## Jupiter and Saturn
+
+Neither planet has a USGS global map in Astropedia, so these two come from other
+sources (full credits in [CREDITS.md](CREDITS.md)):
+
+- `jupiter.jpg`: the Cassini map covers only 60S to 60N, so the polar caps were
+  filled in by fading the top and bottom rows to a flat color. **Those caps are
+  not real data.** The source does not state its longitude system; its left edge
+  is treated as longitude 0. Jupiter's clouds move relative to the body, so the
+  longitude is only a starting orientation either way.
+- `saturn.jpg`: longitude 0 was the left edge of the source and was moved to the
+  centre. The author's latitudes are planetographic, so rows were resampled to
+  planetocentric latitude for the viewer's spherical bodies (Saturn is about 10%
+  flattened, so rows shift by up to ~47 px). Saturn's rings are not drawn.
+

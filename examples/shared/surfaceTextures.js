@@ -14,7 +14,8 @@ import { bodyFixedToInertial } from './bodyOrientation.js';
 // the two templates live at different depths (/earth/ vs /earth/trajectory/).
 const SURFACE_TEXTURES = Object.fromEntries(Object.entries({
   199: 'mercury', 299: 'venus', 399: 'earth', 301: 'moon', 499: 'mars',
-  501: 'io', 502: 'europa', 503: 'ganymede', 504: 'callisto',
+  599: 'jupiter', 501: 'io', 502: 'europa', 503: 'ganymede', 504: 'callisto',
+  699: 'saturn',
   602: 'enceladus', 603: 'tethys', 604: 'dione', 605: 'rhea', 606: 'titan', 608: 'iapetus',
   801: 'triton', 901: 'charon', 999: 'pluto',
   2000001: 'ceres',
@@ -42,6 +43,22 @@ export function hasSurfaceTexture(b) {
   return b.bodyId in SURFACE_TEXTURES;
 }
 
+let dotMask = null;
+/** A white disc on transparent, shared by every dot. */
+function roundDotMask() {
+  if (!dotMask) {
+    const c = document.createElement('canvas');
+    c.width = c.height = 64;
+    const g = c.getContext('2d');
+    g.beginPath();
+    g.arc(32, 32, 30, 0, 2 * Math.PI);
+    g.fillStyle = '#fff';
+    g.fill();
+    dotMask = new THREE.CanvasTexture(c);
+  }
+  return dotMask;
+}
+
 /** Screen-space dot size (px) and the apparent sphere radius (px) below which it replaces the sphere. */
 const MIN_DOT_PX = 7;
 const MIN_SPHERE_RADIUS_PX = 3;
@@ -56,7 +73,8 @@ export function makeMarkerMesh(b, radius, isCentral, renderer) {
   const mesh = makeSphere(b, radius, isCentral, renderer);
   const dot = new THREE.Points(
     new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute([0, 0, 0], 3)),
-    new THREE.PointsMaterial({ color: b.color, size: MIN_DOT_PX, sizeAttenuation: false }),
+    // GL points are squares; the round alpha mask (cut out with alphaTest) makes it a disc.
+    new THREE.PointsMaterial({ color: b.color, size: MIN_DOT_PX, sizeAttenuation: false, map: roundDotMask(), alphaTest: 0.5 }),
   );
   dot.visible = false;
   dot.frustumCulled = false;
