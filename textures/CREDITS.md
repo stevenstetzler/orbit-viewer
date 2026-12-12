@@ -1,6 +1,6 @@
 # Credits and license information
 
-Licensing and citation details for the images in this folder: Earth and Moon (NASA), Jupiter (NASA), Saturn and Neptune (third-party maps), a Uranus placeholder, then the 17 USGS products.
+Licensing and citation details for the images in this folder: Earth and Moon (NASA), Jupiter, Saturn and Neptune (maps by Björn Jónsson), a Uranus placeholder, then the 17 USGS products.
 
 The app shows the same information: each `/<body>/` and `/<body>/trajectory/` page
 has a **Credits** link at the bottom-left of the sidebar that opens a popup with the
@@ -55,7 +55,7 @@ Checked on 2026-12-12.
   Survey"), and that non-USGS material used with permission on USGS sites must be
   cleared with its rights holder. Treat this paragraph as unverified until the
   policy page itself has been read.
-- **Third-party maps** (Saturn, Neptune): see the author's own terms below.
+- **Third-party maps** (Jupiter, Saturn, Neptune): see the author's own terms below.
 - **No NASA or USGS page we read marks its image as copyright-protected by a third
   party.** Where those sources name other authors (for example Mercury, Ceres,
   Europa, Tethys, Rhea, Pluto and Charon), the credits are given in each entry and in
@@ -87,23 +87,32 @@ Checked on 2026-12-12.
   - File: https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_2k.jpg
   - Used at its downloaded size.
 
-## Jupiter (NASA)
+## Jupiter (Björn Jónsson)
 
-- `jupiter.jpg`: NASA/JPL/University of Arizona, **PIA02864, "Still from
-  Planetwide Movie"** (NASA Photojournal, image added 12/27/2000; Cassini
-  Orbiter, Imaging Science Subsystem).
-  - Page: https://photojournal.jpl.nasa.gov/catalog/PIA02864 (redirects to
-    https://science.nasa.gov/photojournal/still-from-planetwide-movie/)
-  - File: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02864/PIA02864.tif
-  - Credit line on the page: "NASA/JPL/University of Arizona".
-  - Per the page: a color cylindrical projection of the complete circumference of
-    Jupiter, from 60 degrees south to 60 degrees north, produced from six images
-    taken by Cassini's narrow-angle camera on Oct. 31, 2000 in red, green and blue
-    filters; the smallest visible features at the equator are about 600 km across.
-  - The page has no license text beyond the credit line. See #13 for the open
-    question of NASA's media usage terms.
-  - Changes made here: the polar caps were synthesized (edge rows faded to a flat
-    color), and the image was saved as a JPEG.
+- `jupiter.jpg`: **Björn Jónsson, "A Voyager 2 map of Jupiter"** (one of three Voyager 2
+  maps on his site; this is the 2026 update of his 2002 map, same source data).
+  - Page: https://bjj.mmedia.is/data/jupiter_vgr2_ov/index.html
+  - File: https://bjj.mmedia.is/data/jupiter_vgr2_ov/jupiter_vgr2_ov_19790630.jpg
+    (5760x2880).
+  - Source data, per the author: 126 images from Voyager 2's narrow-angle camera
+    (63 orange, 63 violet) taken on June 30, 1979 from about 8.7 million km,
+    assembled from seven 3x3 mosaics; synthetic green; calibrated images from the
+    Ring-Moon Systems Node of NASA's Planetary Data System.
+  - Map details, per the author: simple cylindrical, latitudes -90 to 90
+    (planetographic), longitudes in System III with 0 at the left/right edges and 180
+    at the center; meant to be rendered on an ellipsoid of 71516 km equatorial and
+    66871 km polar radius. Small gaps near the poles, especially the south, are filled
+    with smooth featureless dummy data.
+  - Usage terms: the same as for the Saturn map below
+    (https://bjj.mmedia.is/acknow.html).
+  - Changes made here: rolled so longitude 0 is at the image center (assuming east
+    is to the right, which the page does not state), rows resampled from planetographic
+    to planetocentric latitude, downsampled to 4096x2048, saved as a JPEG.
+  - Shows Jupiter as it looked in 1979.
+  - History: an earlier version of this texture used NASA's Cassini map PIA02864
+    ("Still from Planetwide Movie", NASA/JPL/University of Arizona). It was replaced
+    because it covered only 60S to 60N (the poles had to be synthesized) and did not
+    state its longitude system.
 
 ## Saturn (Björn Jónsson)
 
@@ -510,13 +519,11 @@ settled:
   filled in" (Mercury, Ceres, Europa, Titan, Pluto, Charon, and the use constraint of
   the others marked "None"). The Astropedia "About" page does not define it.
 - The USGS policy page itself has not been read (see "General reuse terms").
-- Jupiter's PIA02864 page gives only a credit line; NASA's general media guidelines
-  above are what we rely on for terms.
-- Björn Jónsson's terms (Saturn, Neptune) are informal text on a personal site
+- Björn Jónsson's terms (Jupiter, Saturn, Neptune) are informal text on a personal site
   ("publicly available ... please mention their origin"), not a license. He also asks to
   see uses of his maps.
-- Jupiter's longitude system is not stated by its source and its polar caps are
-  synthesized; Neptune's north (above ~50N) is fictional; Uranus is a placeholder.
+- Jupiter's map states System III longitudes but not which way they run (we assume
+  east to the right); Neptune's north (above ~50N) is fictional; Uranus is a placeholder.
 - Callisto's Astropedia page lists no references.
 - Some reference lists above are copied verbatim from the pages and a few citations
   may be split where the source text wrapped.

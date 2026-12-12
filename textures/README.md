@@ -10,7 +10,7 @@ IAU pole/prime-meridian constants in `kernels/pck00011.tpc`
 | --- | --- |
 | `earth.jpg` | NASA Earth Observatory, Blue Marble Next Generation, September 2004 (5400x2700): https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/september/world.200409.3x5400x2700.jpg |
 | `moon.jpg` | NASA Scientific Visualization Studio #4720, LROC color mosaic (2048x1024): https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_2k.jpg |
-| `jupiter.jpg` | NASA/JPL/University of Arizona, [PIA02864 "Still from Planetwide Movie"](https://photojournal.jpl.nasa.gov/catalog/PIA02864), Cassini color cylindrical map (1799x600): https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02864/PIA02864.tif |
+| `jupiter.jpg` | Björn Jónsson, [A Voyager 2 map of Jupiter](https://bjj.mmedia.is/data/jupiter_vgr2_ov/index.html) (June 30, 1979; 5760x2880): https://bjj.mmedia.is/data/jupiter_vgr2_ov/jupiter_vgr2_ov_19790630.jpg |
 | `saturn.jpg` | Björn Jónsson, [A map of Saturn](https://bjj.mmedia.is/data/saturn/) (Cassini south, Voyager 2 north; 2880x1440): https://bjj.mmedia.is/data/saturn/saturn.jpg |
 | `uranus.jpg` | **Placeholder, not a map**: a solid #0087d5 swatch, the plain-blue Uranus texture listed on JPL's [Solar System Simulator texture-map page](https://space.jpl.nasa.gov/tmaps/uranus.html) (data source "fictional") |
 | `neptune.jpg` | Björn Jónsson, [A map of Neptune](https://bjj.mmedia.is/data/neptune/) (Voyager 2, August 1989; 1800x900): https://bjj.mmedia.is/data/neptune/neptune.jpg |
@@ -69,11 +69,15 @@ Bennu and Ryugu (no suitable georeferenced global map in Astropedia).
 None of these planets has a USGS global map in Astropedia, so they come from other
 sources (full credits in [CREDITS.md](CREDITS.md)):
 
-- `jupiter.jpg`: the Cassini map covers only 60S to 60N, so the polar caps were
-  filled in by fading the top and bottom rows to a flat color. **Those caps are
-  not real data.** The source does not state its longitude system; its left edge
-  is treated as longitude 0. Jupiter's clouds move relative to the body, so the
-  longitude is only a starting orientation either way.
+- `jupiter.jpg`: Björn Jónsson's Voyager 2 map (June 30, 1979), a full global map.
+  His page gives longitudes in System III with 0 at the left/right edges and 180 at
+  the centre; the image was rolled so 0 is at the centre (assuming the usual
+  east-to-the-right layout, which the page does not state). Latitudes were
+  resampled from planetographic to planetocentric (rows shift up to ~60 px at full
+  size), and the image was downsampled to 4096x2048. Small gaps near the poles are
+  smooth dummy data, per the author. The map shows Jupiter as it looked in 1979.
+  An earlier version of this texture used NASA's Cassini PIA02864, which covered only
+  60S to 60N and gave no longitude system, so it was replaced.
 - `saturn.jpg`: longitude 0 was the left edge of the source and was moved to the
   centre. The author's latitudes are planetographic, so rows were resampled to
   planetocentric latitude for the viewer's spherical bodies (Saturn is about 10%

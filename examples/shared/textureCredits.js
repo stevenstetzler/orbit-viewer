@@ -42,17 +42,15 @@ export const TEXTURE_CREDITS = {
   "599": {
     "name": "Jupiter",
     "file": "jupiter.jpg",
-    "group": "nasa",
-    "title": "PIA02864 \"Still from Planetwide Movie\" (NASA Photojournal), Cassini color cylindrical map",
-    "page": "https://photojournal.jpl.nasa.gov/catalog/PIA02864",
-    "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02864/PIA02864.tif",
-    "credit": "NASA/JPL/University of Arizona (Cassini Orbiter, Imaging Science Subsystem). Per the page: produced from six images taken by Cassini's narrow-angle camera on Oct. 31, 2000 in red, green and blue filters.",
-    "terms": [
-      "The Photojournal page gives only the credit line \"NASA/JPL/University of Arizona\" and no license text."
-    ],
+    "group": "jonsson",
+    "title": "A Voyager 2 map of Jupiter (Björn Jónsson), June 30, 1979, 5760x2880",
+    "page": "https://bjj.mmedia.is/data/jupiter_vgr2_ov/index.html",
+    "download": "https://bjj.mmedia.is/data/jupiter_vgr2_ov/jupiter_vgr2_ov_19790630.jpg",
+    "credit": "Björn Jónsson. Built from 126 Voyager 2 narrow-angle images (orange and violet filters) taken on June 30, 1979 from about 8.7 million km, with synthetic green; calibrated images from the Ring-Moon Systems Node of NASA's Planetary Data System.",
+    "terms": [],
     "notes": [
-      "The map covers only 60S to 60N; the polar caps shown here are synthesized (edge rows faded to a flat color) and are not real data.",
-      "The source does not state its longitude system; its left edge is treated as longitude 0."
+      "Shows Jupiter as it looked in 1979. Small gaps near the poles (mostly the south) are filled with smooth featureless dummy data, per the author.",
+      "The author gives longitudes in System III with 0 at the left/right edges and 180 at the center; the image was rolled so longitude 0 is at the center, assuming the usual east-to-the-right layout (the page does not say which way longitude runs). Latitudes were resampled from planetographic to planetocentric for a spherical body, and the image was downsampled to 4096x2048."
     ],
     "refs": []
   },
