@@ -17,7 +17,7 @@ const SURFACE_TEXTURES = Object.fromEntries(Object.entries({
   599: 'jupiter', 501: 'io', 502: 'europa', 503: 'ganymede', 504: 'callisto',
   699: 'saturn',
   602: 'enceladus', 603: 'tethys', 604: 'dione', 605: 'rhea', 606: 'titan', 608: 'iapetus',
-  899: 'neptune', 801: 'triton', 901: 'charon', 999: 'pluto',
+  799: 'uranus', 899: 'neptune', 801: 'triton', 901: 'charon', 999: 'pluto',
   2000001: 'ceres',
 }).map(([id, name]) => [id, new URL(`../../textures/${name}.jpg`, import.meta.url).href]));
 const textureLoader = new THREE.TextureLoader();

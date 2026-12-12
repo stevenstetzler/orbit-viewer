@@ -1,6 +1,6 @@
 # Credits and license information
 
-Licensing and citation details for the images in this folder: Earth and Moon (NASA), Jupiter (NASA), Saturn and Neptune (third-party maps), then the 17 USGS products.
+Licensing and citation details for the images in this folder: Earth and Moon (NASA), Jupiter (NASA), Saturn and Neptune (third-party maps), a Uranus placeholder, then the 17 USGS products.
 
 ## What the USGS Astropedia pages and API provide
 
@@ -72,6 +72,20 @@ legal advice; check a product page before redistributing anything.
     from planetographic to planetocentric latitude, saved as a JPEG.
   - The author describes the map as a work in progress ("an improved version of
     the map will hopefully show up in the future"), with some faint seams.
+
+## Uranus (placeholder)
+
+- `uranus.jpg` is **not a map**. It is a solid blue swatch we generated from the
+  color JPL lists for its Uranus texture: "Plain solid blue texture. (It's just a
+  solid color, really! It's hex #0087d5, RGB 0,135,213 and HSB 201,100,83.)"
+  - Source of the color: JPL Solar System Simulator texture maps,
+    https://space.jpl.nasa.gov/tmaps/uranus.html (row "0/Uranus": data source
+    "fictional", creator Seal, owner JPL/Caltech, 720x360). We did not download or
+    redistribute any file from that page, only used the published color value.
+  - There is no NASA global map of Uranus. A candidate from ESO Supernova
+    (https://supernova.eso.org/germany/exhibition/images/uranusmap-10x5k-CC/,
+    credit "NASA") was not used because its origin could not be verified; details
+    are in #13.
 
 ## Neptune (Björn Jónsson)
 

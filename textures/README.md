@@ -12,6 +12,7 @@ IAU pole/prime-meridian constants in `kernels/pck00011.tpc`
 | `moon.jpg` | NASA Scientific Visualization Studio #4720, LROC color mosaic (2048x1024): https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_2k.jpg |
 | `jupiter.jpg` | NASA/JPL/University of Arizona, [PIA02864 "Still from Planetwide Movie"](https://photojournal.jpl.nasa.gov/catalog/PIA02864), Cassini color cylindrical map (1799x600): https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02864/PIA02864.tif |
 | `saturn.jpg` | Björn Jónsson, [A map of Saturn](https://bjj.mmedia.is/data/saturn/) (Cassini south, Voyager 2 north; 2880x1440): https://bjj.mmedia.is/data/saturn/saturn.jpg |
+| `uranus.jpg` | **Placeholder, not a map**: a solid #0087d5 swatch, the plain-blue Uranus texture listed on JPL's [Solar System Simulator texture-map page](https://space.jpl.nasa.gov/tmaps/uranus.html) (data source "fictional") |
 | `neptune.jpg` | Björn Jónsson, [A map of Neptune](https://bjj.mmedia.is/data/neptune/) (Voyager 2, August 1989; 1800x900): https://bjj.mmedia.is/data/neptune/neptune.jpg |
 
 NASA imagery is generally not copyrighted; see
@@ -19,7 +20,7 @@ https://www.nasa.gov/nasa-brand-center/images-and-media/ for usage guidelines.
 
 ## USGS Astropedia global maps
 
-Everything except `earth.jpg`, `moon.jpg`, `jupiter.jpg`, `saturn.jpg` and `neptune.jpg` comes from the USGS Astrogeology
+Everything except `earth.jpg`, `moon.jpg`, `jupiter.jpg`, `saturn.jpg`, `neptune.jpg` and `uranus.jpg` comes from the USGS Astrogeology
 Science Center's Astropedia catalog (https://astrogeology.usgs.gov/search).
 Each map was a full-resolution GeoTIFF (up to ~800 MB), downsampled to at most
 4096x2048 and re-encoded as a progressive JPEG (quality 82-86, none over 2.5 MB)
@@ -81,4 +82,10 @@ sources (full credits in [CREDITS.md](CREDITS.md)):
   saw only the southern hemisphere, and the author filled the north by cloning
   southern regions. The map shows Neptune as it looked in 1989 (for example the
   Great Dark Spot, which has since disappeared).
+- `uranus.jpg`: there is no real global map of Uranus to use. Uranus is almost
+  featureless in Voyager 2's images, and JPL's own texture list gives its Uranus
+  texture as data source "fictional", a plain solid color. This file is a 64x32
+  image we generated in that color (the JPEG encodes it as #0088d6, one level off
+  #0087d5); no JPL file is redistributed. An ESO Supernova "Uranus surface map" was
+  considered and not used because its origin could not be verified (see #13).
 
