@@ -1,6 +1,6 @@
 # Credits and license information
 
-Licensing and citation details for the images in this folder: Earth and Moon (NASA), Jupiter (NASA), Saturn (a third-party map), then the 17 USGS products.
+Licensing and citation details for the images in this folder: Earth and Moon (NASA), Jupiter (NASA), Saturn and Neptune (third-party maps), then the 17 USGS products.
 
 ## What the USGS Astropedia pages and API provide
 
@@ -72,6 +72,26 @@ legal advice; check a product page before redistributing anything.
     from planetographic to planetocentric latitude, saved as a JPEG.
   - The author describes the map as a work in progress ("an improved version of
     the map will hopefully show up in the future"), with some faint seams.
+
+## Neptune (Björn Jónsson)
+
+- `neptune.jpg`: **Björn Jónsson, "A map of Neptune"**.
+  - Page: https://bjj.mmedia.is/data/neptune/
+  - File: https://bjj.mmedia.is/data/neptune/neptune.jpg (1800x900).
+  - Source data, per the author: 9 sets of Voyager 2 images taken in August 1989
+    from about 10 million km, each set through orange, green and blue filters
+    (27 images), calibrated, cleaned, reprojected and mosaicked.
+  - **Fictional data**: Voyager 2 saw only Neptune's southern hemisphere, so for
+    regions north of roughly 50N the author "added some fictional data" by cloning
+    southern regions and modifying them.
+  - Map details, per the author: simple cylindrical, latitudes -90 to 90 planetographic,
+    longitude 0 at the left edge; meant to be rendered on an ellipsoid of 24764 km
+    equatorial and 24343 km polar radius; shows Neptune's 1989 appearance.
+  - Usage terms: the same as for the Saturn map above (https://bjj.mmedia.is/acknow.html:
+    "publicly available ... please mention their origin in your work, e.g. 'created by
+    Björn Jónsson' or something equivalent").
+  - Changes made here: longitude 0 rolled to the image centre, rows resampled from
+    planetographic to planetocentric latitude, saved as a JPEG.
 
 ## USGS Astropedia products
 

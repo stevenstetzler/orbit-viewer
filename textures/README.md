@@ -12,13 +12,14 @@ IAU pole/prime-meridian constants in `kernels/pck00011.tpc`
 | `moon.jpg` | NASA Scientific Visualization Studio #4720, LROC color mosaic (2048x1024): https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_2k.jpg |
 | `jupiter.jpg` | NASA/JPL/University of Arizona, [PIA02864 "Still from Planetwide Movie"](https://photojournal.jpl.nasa.gov/catalog/PIA02864), Cassini color cylindrical map (1799x600): https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02864/PIA02864.tif |
 | `saturn.jpg` | Björn Jónsson, [A map of Saturn](https://bjj.mmedia.is/data/saturn/) (Cassini south, Voyager 2 north; 2880x1440): https://bjj.mmedia.is/data/saturn/saturn.jpg |
+| `neptune.jpg` | Björn Jónsson, [A map of Neptune](https://bjj.mmedia.is/data/neptune/) (Voyager 2, August 1989; 1800x900): https://bjj.mmedia.is/data/neptune/neptune.jpg |
 
 NASA imagery is generally not copyrighted; see
 https://www.nasa.gov/nasa-brand-center/images-and-media/ for usage guidelines.
 
 ## USGS Astropedia global maps
 
-Everything except `earth.jpg`, `moon.jpg`, `jupiter.jpg` and `saturn.jpg` comes from the USGS Astrogeology
+Everything except `earth.jpg`, `moon.jpg`, `jupiter.jpg`, `saturn.jpg` and `neptune.jpg` comes from the USGS Astrogeology
 Science Center's Astropedia catalog (https://astrogeology.usgs.gov/search).
 Each map was a full-resolution GeoTIFF (up to ~800 MB), downsampled to at most
 4096x2048 and re-encoded as a progressive JPEG (quality 82-86, none over 2.5 MB)
@@ -60,9 +61,9 @@ Not included: Vesta (the Dawn map uses the post-2012 prime meridian, which does
 not match `pck00011.tpc`'s older IAU Vesta orientation), and Mimas, Eros,
 Bennu and Ryugu (no suitable georeferenced global map in Astropedia).
 
-## Jupiter and Saturn
+## Jupiter, Saturn and Neptune
 
-Neither planet has a USGS global map in Astropedia, so these two come from other
+None of these planets has a USGS global map in Astropedia, so they come from other
 sources (full credits in [CREDITS.md](CREDITS.md)):
 
 - `jupiter.jpg`: the Cassini map covers only 60S to 60N, so the polar caps were
@@ -74,4 +75,10 @@ sources (full credits in [CREDITS.md](CREDITS.md)):
   centre. The author's latitudes are planetographic, so rows were resampled to
   planetocentric latitude for the viewer's spherical bodies (Saturn is about 10%
   flattened, so rows shift by up to ~47 px). Saturn's rings are not drawn.
+- `neptune.jpg`: same treatment as Saturn (longitude 0 moved from the left edge to
+  the centre, planetographic latitudes resampled to planetocentric, rows shift up
+  to ~5 px). **The north polar region above roughly 50N is fictional**: Voyager 2
+  saw only the southern hemisphere, and the author filled the north by cloning
+  southern regions. The map shows Neptune as it looked in 1989 (for example the
+  Great Dark Spot, which has since disappeared).
 
