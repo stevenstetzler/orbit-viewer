@@ -51,8 +51,8 @@ the observer everything else is positioned relative to):
 | Page | Shows |
 | --- | --- |
 | `/solar-system/` | The ten built-in bodies, viewed from the Sun, orbit ellipses only. Includes a JPL Horizons search box for adding asteroids/comets, always fetched over the full 1900-2100 range. |
-| `/solar-system/trajectory/` | The same view, but every orbit line is a real sampled trajectory instead of an idealized ellipse, and View From lets you re-center on any displayed body (not just the Sun). Supports uploading a local `.bsp` to add its own trajectory. |
-| `/<body>/` (e.g. `/earth/`, `/jupiter/`) | A true-to-scale (Linear position, Linear radius) view of one body and its known natural satellites, viewed from and looking at that body. |
+| `/solar-system/trajectory/` | The same view, but every orbit line is a real sampled trajectory instead of an idealized ellipse, and View From lets you re-center on any displayed body (not just the Sun). Supports uploading a local `.bsp` to add its own trajectory. Both trajectory pages have a "Time window" start/end pair (enabled once a kernel is added) that sets the span the epoch slider scrubs over and each added body's line is drawn over, added bodies get a color picker (default red) in the legend, and a sidebar checkbox to hide all trajectory lines and a slider for their thickness. |
+| `/<body>/` (e.g. `/earth/`, `/jupiter/`) | A true-to-scale (Linear position, Linear radius) view of one body and its known natural satellites, viewed from and looking at that body. Earth and the Moon are textured with NASA imagery (`textures/`), spun to their real IAU orientation at the selected epoch (also in `/<body>/trajectory/`). |
 | `/<body>/trajectory/` | The same single-body system, with each satellite's orbit line a real sampled trajectory, View From to re-center on any satellite (the central body's own line then mirrors whichever satellite is the observer), and support for adding a custom trajectory (e.g. a spacecraft) to that system. |
 | `/close-approach/` | Earth + Moon, with a sortable, searchable table (designation, distance in lunar distances, date, H, diameter) of every real close approach within 2 lunar distances since 1900, from [JPL's Close-Approach Data API](https://ssd-api.jpl.nasa.gov/doc/cad.html). Click a row to jump the reference epoch to that approach (restricting the epoch slider to the object's own &plusmn;1-day fetched span) and fetch its real trajectory from Horizons -- only one such object is shown at a time, so selecting a new one replaces whichever was there before. |
 
@@ -104,3 +104,14 @@ were used as the behavioral reference for [spiceJS](https://github.com/stevenste
 the library this viewer depends on. `kernels/naif0012.tls` is NAIF's
 own publicly distributed leapseconds kernel, included here as a
 bundled fixture.
+
+## License and third-party content
+
+The code in this repository is licensed under the GNU General Public License v3.0
+(see [LICENSE](LICENSE)). The images in [`textures/`](textures/) are third-party
+content (NASA, USGS and Björn Jónsson) and are **not** covered by that license; each
+has its own source, credit and terms, listed in
+[`textures/CREDITS.md`](textures/CREDITS.md). The in-app **Credits** link (bottom-left
+of the sidebar on the `/<body>/` pages) shows the credits for the images drawn on
+that page.
+
