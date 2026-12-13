@@ -46,15 +46,26 @@ Checked on 2026-12-12.
   identified as copyright protected with the name of the copyright holder." The
   page also says that for commercial use the material "must not explicitly or
   implicitly convey NASA's endorsement of commercial goods or services".
-- **USGS.** We could not read USGS's policy page directly (the site returned HTTP
-  403 to an automated fetch): https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
-  and https://www.usgs.gov/information-policies-and-instructions/acknowledging-or-crediting-usgs.
-  Search-result summaries of those pages say that USGS-authored or produced data
-  and information are in the U.S. public domain, that USGS asks for credit (the
-  suggested pattern is "(product or data name) courtesy of the U.S. Geological
-  Survey"), and that non-USGS material used with permission on USGS sites must be
-  cleared with its rights holder. Treat this paragraph as unverified until the
-  policy page itself has been read.
+- **USGS.** Our own fetch of USGS's policy pages was blocked by the site (HTTP 403 to
+  an automated request), so a separate web-fetch agent read them for us on
+  2026-12-13; the short quotes below are as that agent reported them, and we have not
+  checked them against the pages ourselves. The pages are "Copyrights and Credits"
+  (https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits)
+  and "Acknowledging or Crediting USGS"
+  (https://www.usgs.gov/information-policies-and-instructions/acknowledging-or-crediting-usgs).
+  - Public domain: "USGS-authored or produced data and information are considered to
+    be in the U.S. Public Domain." and "Most U.S. Geological Survey (USGS) information
+    resides in the Public Domain and may be used without restriction."
+  - Credit is requested, not required ("we ask that proper credit be given"), for
+    example "Credit: U.S. Geological Survey" or "(Product or data name) courtesy of the
+    U.S. Geological Survey".
+  - Some non-USGS photographs, images and graphics on USGS sites are used with the
+    copyright holder's permission and are generally marked as copyrighted; "To use
+    these copyrighted materials, you must obtain permission from the copyright
+    holder".
+  - Neither page mentions data from NASA missions or other agencies that USGS hosts.
+    For these maps we therefore go by each Astropedia product page's own access and
+    use constraints (see each entry) and credit every author and originator it names.
 - **Third-party maps** (Jupiter, Saturn, Neptune): see the author's own terms below.
 - **No NASA or USGS page we read marks its image as copyright-protected by a third
   party.** Where those sources name other authors (for example Mercury, Ceres,
@@ -188,7 +199,9 @@ Checked on 2026-12-12.
 
 Suggested references (as listed on the product page):
 
-- MESSENGER Mercury Dual Imaging System (MDIS) Experiment Data Record (EDR) Software Interface Specification (SIS) document, The Johns Hopkins University, APL, V2T, Jun. 28, 2015. Hawkins, S.E., III, et al., The Mercury Dual Imaging System on the MESSENGER Spacecraft, Space Sci Rev 131: 247–338, DOI 10.1007/s11214-007-9266-3, 2007. Denevi, B.W. et al., Final calibration and multispectral map products from the Mercury Dual Imaging System Wide-Angle Camera on MESSENGER, Lunar Planet. Sci 47, abstract #1264.
+- MESSENGER Mercury Dual Imaging System (MDIS) Experiment Data Record (EDR) Software Interface Specification (SIS) document, The Johns Hopkins University, APL, V2T, Jun. 28, 2015.
+- Hawkins, S.E., III, et al., The Mercury Dual Imaging System on the MESSENGER Spacecraft, Space Sci Rev 131: 247–338, DOI 10.1007/s11214-007-9266-3, 2007.
+- Denevi, B.W. et al., Final calibration and multispectral map products from the Mercury Dual Imaging System Wide-Angle Camera on MESSENGER, Lunar Planet. Sci 47, abstract #1264.
 
 ### Venus (`venus.jpg`)
 
@@ -203,11 +216,8 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Ford, J. P., Plaut, J. J., Weitz, C. M., Farr, T. G., Senske, D. A., Stofan, E. R., Michaels, G., & Parker, T. J. (1993).
-- Guide to Magellan Image Interpretation.
-- JPL Publication 93-24 pp. 1-18. https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19940013181.pdf
-- Ford, J. P., Blom, R. G., Crisp, J. A., Elachi, C., Farr, T. G., Saunders, R. S., Theilig, E. E., et al. (1989).
-- Spaceborne Radar Observations, a guide for Magellan radar-image analysis. JPL Publication 89-41. https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19900013510.pdf
+- Ford, J. P., Plaut, J. J., Weitz, C. M., Farr, T. G., Senske, D. A., Stofan, E. R., Michaels, G., & Parker, T. J. (1993). Guide to Magellan Image Interpretation. JPL Publication 93-24 pp. 1-18. https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19940013181.pdf
+- Ford, J. P., Blom, R. G., Crisp, J. A., Elachi, C., Farr, T. G., Saunders, R. S., Theilig, E. E., et al. (1989). Spaceborne Radar Observations, a guide for Magellan radar-image analysis. JPL Publication 89-41. https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19900013510.pdf
 
 ### Mars (`mars.jpg`)
 
@@ -222,10 +232,12 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Batson, R. M., & Eliason, E. M. (1991). Digital Maps of Mars. Photogrammetric Engineering & Remote Sensing, 61(12), 1499–1507. https://www.asprs.org/wp-content/uploads/pers/1995journal/dec/1995_dec_1499-1507.pdf
+- Batson, R. M., & Eliason, E. M. (1991). Digital Maps of Mars. Photogrammetric Engineering & Remote Sensing, 61(12), 1499–1507.https://www.asprs.org/wp-content/uploads/pers/1995journal/dec/1995_dec_1499-1507.pdf
 - Eric Eliason, Raymond Batson, Anthony Manley, Mars Mosaicked Digital Image Model (MDIM) and Digital Terrain Model (DTM), "Mission to Mars", USA_NASA_PDS_VO_2001-2007, "VO1/VO2-M-VIS-5-DIM-V1.0", NASA Planetary Data System, 2001. http://pdsimage.wr.usgs.gov/Missions/Viking_Orbiter/vo_2007
-- Kirk, R. L., Archinal, B. A., Lee, E. M., Davies, M. E., Colvin, T. R., & Duxbury, T. C. (2001). Global image mosaics of Mars: Assessment of geodetic accuracy. Paper presented at the 32nd Lunar Planetary Science Conference, Lunar Planetary Institute, Houston, TX. https://www.lpi.usra.edu/meetings/lpsc2003/pdf/1485.pdf Williams, D. R. (2018). Viking Mission to Mars. https://nssdc.gsfc.nasa.gov/planetary/viking.html
-- Wu, S. S. C., & Doyle, F. J. (1990). Topographic mapping. In Greeley, R. & Batson, R. M., (Eds.), Planetary Mapping (pp. 169-207). New York, Cambridge University Press. ISBN 0-521-30774-0 Wu, S. S. C., & Schafer, F. J. (1984). Mars control network. In Technical papers of the 50th annual meeting of the American Society of Photogrammetry (Vol. 2, pp. 456-463). Washington, DC: American Congress on Surveying and Mapping. ISBN 0937294713
+- Kirk, R. L., Archinal, B. A., Lee, E. M., Davies, M. E., Colvin, T. R., & Duxbury, T. C. (2001). Global image mosaics of Mars: Assessment of geodetic accuracy. Paper presented at the 32nd Lunar Planetary Science Conference, Lunar Planetary Institute, Houston, TX. https://www.lpi.usra.edu/meetings/lpsc2003/pdf/1485.pdf
+- Williams, D. R. (2018). Viking Mission to Mars. https://nssdc.gsfc.nasa.gov/planetary/viking.html
+- Wu, S. S. C., & Doyle, F. J. (1990). Topographic mapping. In Greeley, R. & Batson, R. M., (Eds.), Planetary Mapping (pp. 169-207). New York, Cambridge University Press. ISBN 0-521-30774-0
+- Wu, S. S. C., & Schafer, F. J. (1984). Mars control network. In Technical papers of the 50th annual meeting of the American Society of Photogrammetry (Vol. 2, pp. 456-463). Washington, DC: American Congress on Surveying and Mapping. ISBN 0937294713
 
 ### Ceres (`ceres.jpg`)
 
@@ -241,16 +253,10 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Polanskey, C., Joy, S., & Raymond, C. (2016).
-- Dawn Ceres Mission: Science Operations Performance.
-- Paper presented at the SpaceOps Conference, Daejeon, Korea. https://arc.aiaa.org/doi/abs/10.2514/6.2016-2442
-- Preusker, F., Scholten, F., Matz, K. D., Elgner, S., Jaumann, R., Roatsch, T., Joy, S. P., Polanskey, C. A., Raymond, C. A., & Russell, C. T. (2016).
-- Dawn at Ceres - Shape model and rotational state.
-- Paper presented at the 47th Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. http://www.hou.usra.edu/meetings/lpsc2016/pdf/1954.pdf
-- Raymond, C. A., Jaumann, R., Nathues, A., Sierks, H., Roatsch, R., Preusker, F., Scholten, F., et al. (2011). The Dawn Topography Investigation. In Russell, C. & Raymond, C. (Eds.),
-- The Dawn Mission to Minor Planets 4 Vesta and 1 Ceres (pp. 487-510). New York, NY: Springer. https://doi.org/10.1007/978-1-4614-4903-4_16
-- Roatsch, T., Kersten, E., Matz, K.-D., Preusker, F., Scholten, F., Jaumann, R., Raymond, C. A., & Russell, C. T. (2016). High-resolution Ceres High Altitude Mapping Orbit Atlas derived from Dawn Framing Camera images.
-- Planetary and Space Sciences, 125, 103-107. https://doi.org/10.1016/j.pss.2016.05.011
+- Polanskey, C., Joy, S., & Raymond, C. (2016). Dawn Ceres Mission: Science Operations Performance. Paper presented at the SpaceOps Conference, Daejeon, Korea. https://arc.aiaa.org/doi/abs/10.2514/6.2016-2442
+- Preusker, F., Scholten, F., Matz, K. D., Elgner, S., Jaumann, R., Roatsch, T., Joy, S. P., Polanskey, C. A., Raymond, C. A., & Russell, C. T. (2016). Dawn at Ceres - Shape model and rotational state. Paper presented at the 47th Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. http://www.hou.usra.edu/meetings/lpsc2016/pdf/1954.pdf
+- Raymond, C. A., Jaumann, R., Nathues, A., Sierks, H., Roatsch, R., Preusker, F., Scholten, F., et al. (2011). The Dawn Topography Investigation. In Russell, C. & Raymond, C. (Eds.), The Dawn Mission to Minor Planets 4 Vesta and 1 Ceres (pp. 487-510). New York, NY: Springer. https://doi.org/10.1007/978-1-4614-4903-4_16
+- Roatsch, T., Kersten, E., Matz, K.-D., Preusker, F., Scholten, F., Jaumann, R., Raymond, C. A., & Russell, C. T. (2016). High-resolution Ceres High Altitude Mapping Orbit Atlas derived from Dawn Framing Camera images. Planetary and Space Sciences, 125, 103-107. https://doi.org/10.1016/j.pss.2016.05.011
 
 ### Io (`io.jpg`)
 
@@ -286,12 +292,10 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Batson, R. (1984).
-- Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
-- Belton, M. J. S., Klaasen, K. P., Clary, M. C., Anderson, J. L., Anger, C. D., Carr, M. H., Chapman, C. R., et al. (1992). The Galileo Solid-State Imaging experiment.
-- Space Science Reviews, 60 (1-4), 413-455. https://doi.org/10.1007/BF00216864
-- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press. U.S. Geological Survey (2002).
-- Controlled Photomosaic Map of Europa, Je 15M CMN. (U.S. Geological Survey Geologic Investigations Series I–2757). Flagstaff, AZ: US Geological Survey. http://pubs.usgs.gov/imap/i2757
+- Batson, R. (1984). Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
+- Belton, M. J. S., Klaasen, K. P., Clary, M. C., Anderson, J. L., Anger, C. D., Carr, M. H., Chapman, C. R., et al. (1992). The Galileo Solid-State Imaging experiment. Space Science Reviews, 60(1-4), 413-455. https://doi.org/10.1007/BF00216864
+- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press.
+- U.S. Geological Survey (2002). Controlled Photomosaic Map of Europa, Je 15M CMN. (U.S. Geological Survey Geologic Investigations Series I–2757). Flagstaff, AZ: US Geological Survey. http://pubs.usgs.gov/imap/i2757
 
 ### Ganymede (`ganymede.jpg`)
 
@@ -304,18 +308,12 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Batson, R. M. (1984).
-- Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
-- Batson, R. M. (1987). Digital cartography of the planets—New methods, its status, and its future.
-- Photogrammetric Engineering and Remote Sensing, 53 (9), 1211–1218. Becker, T. L., Archinal, B. A., Colvin, T., Davies, M., Gitlin, A., Kirk, R. L., & Weller, L. (2001).
-- Final digital global maps of Ganymede, Europa, and Callisto.
-- Paper presented at the 32nd Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. https://www.lpi.usra.edu/meetings/lpsc2001/pdf/2009.pdf
-- Gaddis, L. R., Anderson, J., Becker, K., Becker, T., Cook, D., Edwards, K., Eliason, E., et al. (1997).
-- An overview of the Integrated Software for Imaging Spectrometers (ISIS).
-- Paper presented at the 28th Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. https://www.lpi.usra.edu/meetings/lpsc97/pdf/1226.pdf
-- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press. Kirk, R. L., Thompson, K. T., Becker, T. L., & Lee, E. M. (2000).
-- Photometric modeling for planetary cartography.
-- Paper presented at the 31st Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. https://www.lpi.usra.edu/meetings/lpsc2000/pdf/2025.pdf
+- Batson, R. M. (1984). Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
+- Batson, R. M. (1987). Digital cartography of the planets—New methods, its status, and its future. Photogrammetric Engineering and Remote Sensing, 53(9), 1211–1218.
+- Becker, T. L., Archinal, B. A., Colvin, T., Davies, M., Gitlin, A., Kirk, R. L., & Weller, L. (2001). Final digital global maps of Ganymede, Europa, and Callisto. Paper presented at the 32nd Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. https://www.lpi.usra.edu/meetings/lpsc2001/pdf/2009.pdf
+- Gaddis, L. R., Anderson, J., Becker, K., Becker, T., Cook, D., Edwards, K., Eliason, E., et al. (1997). An overview of the Integrated Software for Imaging Spectrometers (ISIS). Paper presented at the 28th Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. https://www.lpi.usra.edu/meetings/lpsc97/pdf/1226.pdf
+- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press.
+- Kirk, R. L., Thompson, K. T., Becker, T. L., & Lee, E. M. (2000). Photometric modeling for planetary cartography. Paper presented at the 31st Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. https://www.lpi.usra.edu/meetings/lpsc2000/pdf/2025.pdf
 - McEwen, A. S. (1991). Photometric functions for photoclinometry and other applications. Icarus, 92, 298–311. https://doi.org/10.1016/0019-1035(91)90053-V
 
 ### Callisto (`callisto.jpg`)
@@ -343,14 +341,9 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Bland, M. T., Becker, T. L., Edmundson, K. L., Roatsch, T., Archinal, B. A., Takir, D., Patterson, G. W., et al. (2018). A new Enceladus global control network, image mosaic, and updated pointing kernels from Cassini's 13‐year mission.
-- Earth and Space Science, 5 (10), 604–621. https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018EA000399
-- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016).
-- Cartography of the medium-sized saturnian satellites based on Cassini-ISS images.
-- Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
-- Porco C. C., West, R. A., Squyres, S., McEwan, A., Thomas, P., Murray, C. D., Delgenio, A., et al. (2004). Cassini Imaging Science: Instrument Characteristics and Anticipated Scientific Investigations at Saturn. In: Russell C. T. (Eds.),
-- The Cassini-Huygens Mission.
-- Dordrecht, Netherlands: Springer. https://doi.org/10.1007/1-4020-3874-7_6
+- Bland, M. T., Becker, T. L., Edmundson, K. L., Roatsch, T., Archinal, B. A., Takir, D., Patterson, G. W., et al. (2018). A new Enceladus global control network, image mosaic, and updated pointing kernels from Cassini's 13‐year mission. Earth and Space Science, 5(10), 604–621. https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018EA000399
+- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016). Cartography of the medium-sized saturnian satellites based on Cassini-ISS images. Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
+- Porco C. C., West, R. A., Squyres, S., McEwan, A., Thomas, P., Murray, C. D., Delgenio, A., et al. (2004). Cassini Imaging Science: Instrument Characteristics and Anticipated Scientific Investigations at Saturn. In: Russell C. T. (Eds.), The Cassini-Huygens Mission. Dordrecht, Netherlands: Springer. https://doi.org/10.1007/1-4020-3874-7_6
 
 ### Tethys (`tethys.jpg`)
 
@@ -379,13 +372,10 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Batson, R. (1984).
-- Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
-- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press. Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016).
-- Cartography of the medium-sized saturnian satellites based on Cassini-ISS images.
-- Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf Schnek, P. (2016).
-- Global color and cartographic mapping of Saturn’s midsize icy moons.
-- Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3053.pdf
+- Batson, R. (1984). Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
+- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press.
+- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016). Cartography of the medium-sized saturnian satellites based on Cassini-ISS images. Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
+- Schnek, P. (2016). Global color and cartographic mapping of Saturn’s midsize icy moons. Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3053.pdf
 
 ### Rhea (`rhea.jpg`)
 
@@ -400,12 +390,10 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Batson, R. (1984).
-- Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
-- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press. National Aeronautics and Space Agency (NASA) Jet Propulsion Laboratory (JPL) (2011). Photojournal: PIA12821: Map of Rhea - January 2011. https://photojournal.jpl.nasa.gov/catalog/PIA12821
-- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016).
-- Cartography of the medium-sized saturnian satellites based on Cassini-ISS images.
-- Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
+- Batson, R. (1984). Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
+- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press.
+- National Aeronautics and Space Agency (NASA) Jet Propulsion Laboratory (JPL) (2011). Photojournal: PIA12821: Map of Rhea - January 2011. https://photojournal.jpl.nasa.gov/catalog/PIA12821
+- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016). Cartography of the medium-sized saturnian satellites based on Cassini-ISS images. Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
 
 ### Titan (`titan.jpg`)
 
@@ -421,15 +409,10 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Perry, J., McEwen, A., Fussner, S., Turtle, E., West, R., Porco, C., Knowles, B., Dawson, D., & Cassini ISS Team (2005).
-- Processing ISS images of Titan's Surface.
-- Paper presented at the 36th Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20050173947.pdf
+- Perry, J., McEwen, A., Fussner, S., Turtle, E., West, R., Porco, C., Knowles, B., Dawson, D., & Cassini ISS Team (2005). Processing ISS images of Titan's Surface. Paper presented at the 36th Lunar and Planetary Science Conference, Lunar and Planetary Institute, Houston, TX. https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20050173947.pdf
 - Porco, C., Baker, E., Barbara, J., Beurle, K., Brahic, A., Burns, J. A., Charnoz, S., et al. (2005). Imaging of Titan from the Cassini Spacecraft. Nature, 434, 159-168. https://doi.org/10.1038/nature03436
-- Porco C. C., West, R. A., Squyres, S., McEwan, A., Thomas, P., Murray, C. D., Delgenio, A., et al. (2004). Cassini Imaging Science: Instrument Characteristics and Anticipated Scientific Investigations at Saturn. In Russell C.T. (Eds.),
-- The Cassini-Huygens Mission (pp. 363-347). Dordrecht, Netherlands: Springer. https://doi.org/10.1007/1-4020-3874-7_6
-- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016).
-- Cartography of the medium-sized saturnian satellites based on Cassini-ISS images.
-- Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
+- Porco C. C., West, R. A., Squyres, S., McEwan, A., Thomas, P., Murray, C. D., Delgenio, A., et al. (2004). Cassini Imaging Science: Instrument Characteristics and Anticipated Scientific Investigations at Saturn. In Russell C.T. (Eds.), The Cassini-Huygens Mission (pp. 363-347). Dordrecht, Netherlands: Springer. https://doi.org/10.1007/1-4020-3874-7_6
+- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016). Cartography of the medium-sized saturnian satellites based on Cassini-ISS images. Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
 
 ### Iapetus (`iapetus.jpg`)
 
@@ -443,13 +426,11 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Batson, R. (1984).
-- Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
-- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press. National Aeronautics and Space Agency (NASA) Jet Propulsion Laboratory (JPL) (2008). PIA08406: Map of Iapetus - January 2008. https://photojournal.jpl.nasa.gov/catalog/PIA08406
+- Batson, R. (1984). Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
+- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press.
+- National Aeronautics and Space Agency (NASA) Jet Propulsion Laboratory (JPL) (2008). PIA08406: Map of Iapetus - January 2008. https://photojournal.jpl.nasa.gov/catalog/PIA08406
 - Porco C. C., West, R. A., Squyres, S., McEwan, A., Thomas, P., Murray, C. D., Delgenio, A., et al. (2004) Cassini Imaging Science: Instrument Characteristics and Anticipated Scientific Investigations at Saturn. In: Russell C.T. (eds) The Cassini-Huygens Mission. Springer, Dordrecht. https://doi.org/10.1007/1-4020-3874-7_6
-- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016).
-- Cartography of the medium-sized saturnian satellites based on Cassini-ISS images.
-- Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
+- Roatsch, T., Kersten, E., Matz, K.-D., Scholten, F., & Porco, C. C. (2016). Cartography of the medium-sized saturnian satellites based on Cassini-ISS images. Paper presented at the Enceladus and the Icy Moons of Saturn Conference, Lunar and Planetary Institute, Boulder, CO. https://www.hou.usra.edu/meetings/enceladus2016/pdf/3032.pdf
 
 ### Triton (`triton.jpg`)
 
@@ -465,14 +446,12 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Abelson, P. H. (1989). Voyager 2 at Neptune and Triton.
-- Science, 246 (4936), 1369. https://doi.org/10.1126/science.246.4936.1369 Batson, R. (1984).
-- Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
-- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press. National Aeronautics and Space Agency (NASA) Jet Propulsion Laboratory (JPL) (2014). Photojournal: PIA18668: Map of Triton. https://photojournal.jpl.nasa.gov/catalog/PIA18668
-- Smith, B. A., Soderblom, L. A., Banfield, D., Barnet, C., Basilevsky, A. T., Beebe, R. F., Bollinger, K., et al. (1989). Voyager 2 at Neptune: Imaging science results.
-- Science, 246 (4936), 1422-1449. https://doi.org/10.1126/science.246.4936.1422
-- Stone, E. C., & Miner, E. D. (1989). The Voyager 2 encounter with the Neptunian System.
-- Science, 246 (4936), 1417-1421. https://doi.org/10.1126/science.246.4936.1417
+- Abelson, P. H. (1989). Voyager 2 at Neptune and Triton. Science, 246(4936), 1369. https://doi.org/10.1126/science.246.4936.1369
+- Batson, R. (1984). Voyager 1 and 2 Atlas of Six Saturnian Satellites (NASA-SP-474). Washington, DC: National Aeronautics and Space Administration (NASA). https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19840027171.pdf
+- Greely, R., & Batson, R. (2007). Planetary Mapping. (ISBN 0-521-30774-0). New York, NY: Cambridge University Press.
+- National Aeronautics and Space Agency (NASA) Jet Propulsion Laboratory (JPL) (2014). Photojournal: PIA18668: Map of Triton. https://photojournal.jpl.nasa.gov/catalog/PIA18668
+- Smith, B. A., Soderblom, L. A., Banfield, D., Barnet, C., Basilevsky, A. T., Beebe, R. F., Bollinger, K., et al. (1989). Voyager 2 at Neptune: Imaging science results. Science, 246(4936), 1422-1449. https://doi.org/10.1126/science.246.4936.1422
+- Stone, E. C., & Miner, E. D. (1989). The Voyager 2 encounter with the Neptunian System. Science, 246(4936), 1417-1421. https://doi.org/10.1126/science.246.4936.1417
 
 ### Pluto (`pluto.jpg`)
 
@@ -488,8 +467,7 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Moore, J. M., McKinnon, W. B., Spencer, J. R., Howard, A. D., Schenk, P. M., Beyer, R. A., New Horizons Science Team, et al. (2016). The Geology of Pluto and Charon Through the Eyes of New Horizons.
-- Science, 351 (6279), 284-1293. https://doi.org/10.1126/science.aad7055
+- Moore, J. M., McKinnon, W. B., Spencer, J. R., Howard, A. D., Schenk, P. M., Beyer, R. A., New Horizons Science Team, et al. (2016). The Geology of Pluto and Charon Through the Eyes of New Horizons. Science, 351(6279), 284-1293. https://doi.org/10.1126/science.aad7055
 - Schenk, P. M., Beyer, R. A., McKinnon, W. B., Moore, J. M., Spencer, J. R., White, O. L., New Horizons Geology and Geophysics Investigation Team, et al. (2018). Basin, Fractures and Volcanoes: Global Cartography and Topography of Pluto from New Horizons. Icarus, 314, 400-433. https://doi.org/10.1016/j.icarus.2018.06.008
 
 ### Charon (`charon.jpg`)
@@ -506,8 +484,7 @@ Suggested references (as listed on the product page):
 
 Suggested references (as listed on the product page):
 
-- Moore, J. M., McKinnon, W. B., Spencer, J. R., Howard, A. D., Schenk, P. M., Beyer, R. A., Nimmo, F., et al. (2016). The Geology of Pluto and Charon Through the Eyes of New Horizons.
-- Science, 351 (6279), 1284-1293. https://10.1126/science.aad7055
+- Moore, J. M., McKinnon, W. B., Spencer, J. R., Howard, A. D., Schenk, P. M., Beyer, R. A., Nimmo, F., et al. (2016). The Geology of Pluto and Charon Through the Eyes of New Horizons. Science, 351(6279), 1284-1293. https://10.1126/science.aad7055
 - Schenk, P., Beyer, R. A., McKinnon, W. B., Moore, J. M., Spencer, J. R., White, O. L., New Horizons Geology and Geophysics Investigation Team, et al. (2018). Breaking Up is Hard to Do: Global Cartography and Topography of Charon from New Horizons. Icarus, 315, 124-145. https://doi.org/10.1016/j.icarus.2018.06.010
 
 ## Still open
@@ -518,13 +495,13 @@ settled:
 - Whether "None" in an Astropedia constraint field means "no restriction" or "not
   filled in" (Mercury, Ceres, Europa, Titan, Pluto, Charon, and the use constraint of
   the others marked "None"). The Astropedia "About" page does not define it.
-- The USGS policy page itself has not been read (see "General reuse terms").
+- The USGS policy quotes were retrieved by a fetch agent, not read directly by us, and
+  they do not cover NASA-mission data that USGS hosts (see "General reuse terms").
 - Björn Jónsson's terms (Jupiter, Saturn, Neptune) are informal text on a personal site
   ("publicly available ... please mention their origin"), not a license. He also asks to
   see uses of his maps.
 - Jupiter's map states System III longitudes but not which way they run (we assume
   east to the right); Neptune's north (above ~50N) is fictional; Uranus is a placeholder.
-- Callisto's Astropedia page lists no references.
-- Some reference lists above are copied verbatim from the pages and a few citations
-  may be split where the source text wrapped.
+- Callisto's Astropedia page lists no references. (Reference lists for the other 16
+  products were re-parsed from the pages' own structure, one citation per entry.)
 

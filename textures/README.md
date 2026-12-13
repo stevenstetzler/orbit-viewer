@@ -1,5 +1,9 @@
 # Surface textures
 
+These images are third-party content and are not covered by the repository's
+license (see the root `README.md`); each one's source, credit and terms are in
+[CREDITS.md](CREDITS.md).
+
 Equirectangular images (longitude 0 at the image centre) draped on the
 body spheres in the `/<body>/` and `/<body>/trajectory/` views -- see
 `SURFACE_TEXTURES` in `examples/shared/surfaceTextures.js`. Orientation comes from the

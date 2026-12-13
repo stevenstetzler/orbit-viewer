@@ -104,3 +104,14 @@ were used as the behavioral reference for [spiceJS](https://github.com/stevenste
 the library this viewer depends on. `kernels/naif0012.tls` is NAIF's
 own publicly distributed leapseconds kernel, included here as a
 bundled fixture.
+
+## License and third-party content
+
+The code in this repository is licensed under the GNU General Public License v3.0
+(see [LICENSE](LICENSE)). The images in [`textures/`](textures/) are third-party
+content (NASA, USGS and Björn Jónsson) and are **not** covered by that license; each
+has its own source, credit and terms, listed in
+[`textures/CREDITS.md`](textures/CREDITS.md). The in-app **Credits** link (bottom-left
+of the sidebar on the `/<body>/` pages) shows the credits for the images drawn on
+that page.
+
